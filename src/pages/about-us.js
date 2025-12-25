@@ -5,9 +5,8 @@ import MakeupSection from "../components/Home/MakeupSection";
 import Testimonial from "../components/Home/Testimonial";
 import Newsletter from "../components/Home/Newsletter";
 import InstagramSection from "../components/Home/InstagramSection";
-import 'node_modules/react-modal-video/css/modal-video.css';
-import ModalVideo from 'react-modal-video';
-
+// import 'node_modules/react-modal-video/css/modal-video.css';
+import ModalVideo from "react-modal-video";
 
 const AboutPage = () => {
   const [isOpen, setOpen] = useState(false);
@@ -32,43 +31,42 @@ const AboutPage = () => {
             <div className="row justify-content-center">
               <div className="col-lg-8">
                 <div className="about-us-wrapper">
-                  <h1>Ensure Superlative Support with Technology.</h1>
+                  <h1>
+                    Kart — <span className="color-green">Professional</span>{" "}
+                    Beauty Care Created in the Salon
+                  </h1>
                   <p>
-                    Donec accumsan justo eget porta pellentesque. Etiam vitae
-                    malesuada lorem, sed lobortis arcu. Aenean onegn vulputate
-                    ligula eu elit porttitor tempus. Suspendisse ultrices augue
-                    ac tempus hendrerit. Integer id cursusourc ligula, quis
-                    faucibus enim. Donec sit amet aliquam leo. Donec eget risus
-                    elementum, finibus elit vel, goutava condimentum sapien. In
-                    hac habitasse platea dictumst. Cras faucibus lacus
-                    scelerisque elementum aliquam. Ut porta efficitur metus sed
-                    varius.
+                    Kart is a beauty salon where every detail is focused on
+                    results. We create and use professional beauty products for
+                    skin, nail, and body care, combining salon-level performance
+                    with everyday comfort. Our approach is built on hands-on
+                    experience, proven formulas, and visible effectiveness. We
+                    carefully select products for manicure, pedicure, and
+                    complete skincare routines. Every formula is tested in real
+                    salon conditions to ensure safety, consistency, and
+                    long-lasting results. We don’t follow trends blindly — we
+                    choose what truly works and delivers noticeable
+                    improvements.
                   </p>
                   <p>
-                    Donec accumsan justo eget porta pellentesque. Etiam vitae
-                    malesuada lorem, sed lobortis arcu. Aenean onegn vulputate
-                    ligula eu elit porttitor tempus. Suspendisse ultrices augue
-                    ac tempus hendrerit. Integer id cursusourc ligula, quis
-                    faucibus enim. Donec sit amet aliquam leo. Donec eget risus
-                    elementum, finibus elit vel, goutava{" "}
+                    Kart stands for quality you can trust, clean formulations,
+                    and attention to every client. Our products are designed to
+                    support professional treatments and maintain results at
+                    home.
                   </p>
                 </div>
               </div>
             </div>
           </div>
         </div>
-        {/* End About Us Content Section section */}
       </div>
-      <div className="about-us-video">
+      <div className="about-us-video ">
         <div className="container">
           <div className="row">
             <div className="col-12">
               <div className="about-video-thumb">
                 <img src="/assets/img/inner-page/about-video-bg.png" alt="" />
-                <a
-                  data-fancybox="popup-video"
-                  onClick={() => setOpen(true)}
-                >
+                <a data-fancybox="popup-video" onClick={() => setOpen(true)}>
                   <i className="bi bi-play-fill" />
                 </a>
               </div>
@@ -77,16 +75,18 @@ const AboutPage = () => {
         </div>
         <React.Fragment>
           <ModalVideo
-          allowFullScreen={true}
+            allowFullScreen={true}
             channel="youtube"
             youtube={{ mute: 0, autoplay: 0 }}
             isOpen={isOpen}
             videoId="lnTWVAyMHg0"
-            onClose={() => setOpen(false)} 
+            onClose={() => setOpen(false)}
           />
         </React.Fragment>
       </div>
-      <BestBrand />
+      <div className="mt-70">
+        <BestBrand />
+      </div>
       <MakeupSection />
       <Testimonial />
       <BeautyArticle />

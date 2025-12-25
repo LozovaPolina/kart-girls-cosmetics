@@ -1,5 +1,4 @@
-
-import React, {  useMemo } from "react";
+import React, { useMemo } from "react";
 import Link from "next/link";
 import SwiperCore, {
   Autoplay,
@@ -13,8 +12,8 @@ SwiperCore.use([Pagination, Autoplay, EffectFade, Navigation]);
 
 const BestBrand = () => {
   const route = useRouter();
-  const currentPath = route.pathname
-  const bestBranSlideSettings = useMemo(()=>{
+  const currentPath = route.pathname;
+  const bestBranSlideSettings = useMemo(() => {
     return {
       slidesPerView: "auto",
       spaceBetween: 30,
@@ -48,10 +47,10 @@ const BestBrand = () => {
           slidesPerView: 7,
         },
       },
-      }
-    },[])
+    };
+  }, []);
   return (
-    <div className={`best-brand-section mb-110 ${currentPath === "/about-us"? "style-2":""}`}>
+    <div className={`best-brand-section mb-110 `}>
       <div className="container-fluid">
         <div className="section-title style-2 text-center">
           <h3>Our Best Brand</h3>
@@ -59,7 +58,10 @@ const BestBrand = () => {
         <div className="best-brand-wrapper">
           <div className="row">
             <div className="col-lg-12">
-              <Swiper {...bestBranSlideSettings} className="swiper brand-slider">
+              <Swiper
+                {...bestBranSlideSettings}
+                className="swiper brand-slider"
+              >
                 <div className="swiper-wrapper">
                   <SwiperSlide className="swiper-slide">
                     <div className="brand-icon">
@@ -72,7 +74,7 @@ const BestBrand = () => {
                   </SwiperSlide>
                   <SwiperSlide className="swiper-slide">
                     <div className="brand-icon">
-                   <Link legacyBehavior href="/shop">
+                      <Link legacyBehavior href="/shop">
                         <a>
                           <img src="/assets/img/home1/brand-logo2.png" alt="" />
                         </a>
@@ -81,7 +83,7 @@ const BestBrand = () => {
                   </SwiperSlide>
                   <SwiperSlide className="swiper-slide">
                     <div className="brand-icon">
-                   <Link legacyBehavior href="/shop">
+                      <Link legacyBehavior href="/shop">
                         <a>
                           <img src="/assets/img/home1/brand-logo3.png" alt="" />
                         </a>
@@ -90,7 +92,7 @@ const BestBrand = () => {
                   </SwiperSlide>
                   <SwiperSlide className="swiper-slide">
                     <div className="brand-icon">
-                   <Link legacyBehavior href="/shop">
+                      <Link legacyBehavior href="/shop">
                         <a>
                           <img src="/assets/img/home1/brand-logo4.png" alt="" />
                         </a>
@@ -99,7 +101,7 @@ const BestBrand = () => {
                   </SwiperSlide>
                   <SwiperSlide className="swiper-slide">
                     <div className="brand-icon">
-                   <Link legacyBehavior href="/shop">
+                      <Link legacyBehavior href="/shop">
                         <a>
                           <img src="/assets/img/home1/brand-logo5.png" alt="" />
                         </a>
@@ -108,7 +110,7 @@ const BestBrand = () => {
                   </SwiperSlide>
                   <SwiperSlide className="swiper-slide">
                     <div className="brand-icon">
-                   <Link legacyBehavior href="/shop">
+                      <Link legacyBehavior href="/shop">
                         <a>
                           <img src="/assets/img/home1/brand-logo6.png" alt="" />
                         </a>
@@ -117,7 +119,7 @@ const BestBrand = () => {
                   </SwiperSlide>
                   <SwiperSlide className="swiper-slide">
                     <div className="brand-icon">
-                   <Link legacyBehavior href="/shop">
+                      <Link legacyBehavior href="/shop">
                         <a>
                           <img src="/assets/img/home1/brand-logo7.png" alt="" />
                         </a>
@@ -131,7 +133,7 @@ const BestBrand = () => {
         </div>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default BestBrand
+export default BestBrand;

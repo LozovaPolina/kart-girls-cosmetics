@@ -2,75 +2,8 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { useCountdownTimer } from "@/src/hooks/useCountdownTimer";
 import QuantityCounter from "@/src/uitils/QuantityCounter";
-import ProductCard from "../ProductCard/ProductCard";
-export const products = [
-  {
-    id: 1,
-    href: "/shop/product-default",
-    title: "Poutsicle Hydrating Lip Stain",
-    brand: "REVLON",
-    price: 150,
-    oldPrice: 200,
-    isNew: true,
-    discount: 15,
-    images: [
-      "/assets/img/home1/product-img-1.png",
-      "/assets/img/home1/product-img-4.png",
-    ],
-    countdownEnd: "2025-01-10T23:59:59",
-    rating: 5,
-    reviews: 50,
-  },
-  {
-    id: 2,
-    href: "/shop/product-default",
-    title: "Hydrating Waves",
-    brand: "Sea Breeze",
-    price: "$150.00 - $200.00",
-    images: ["/assets/img/home1/product-img-4.png"],
-    // sizes: ["250 ml", "500 ml", "1000 ml", "1500 ml"],
-  },
-  {
-    id: 3,
-    href: "/shop/product-default",
-    title: "Organic Jojoba Blend",
-    brand: "Lash Luxe",
-    price: 150,
-    oldPrice: 200,
-    outOfStock: true,
-    images: ["/assets/img/home1/product-img-5.png"],
-  },
-  {
-    id: 6,
-    href: "/shop/product-default",
-    title: "Organic Jojoba Blend",
-    brand: "Lash Luxe",
-    price: 150,
-    oldPrice: 200,
-    outOfStock: true,
-    images: ["/assets/img/home1/product-img-5.png"],
-  },
-  {
-    id: 4,
-    href: "/shop/product-default",
-    title: "Organic Jojoba Blend",
-    brand: "Lash Luxe",
-    price: 150,
-    oldPrice: 200,
-    outOfStock: true,
-    images: ["/assets/img/home1/product-img-5.png"],
-  },
-  {
-    id: 5,
-    href: "/shop/product-default",
-    title: "Organic Jojoba Blend",
-    brand: "Lash Luxe",
-    price: 150,
-    oldPrice: 200,
-    outOfStock: true,
-    images: ["/assets/img/home1/product-img-5.png"],
-  },
-];
+import ProductCard from "../product/ProductCard/ProductCard";
+import { products } from "@/src/data/products";
 
 const BestSellingProduct = () => {
   const [selectColor, setselectColor] = useState(0);

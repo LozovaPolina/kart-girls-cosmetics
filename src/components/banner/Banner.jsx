@@ -93,15 +93,6 @@ const Banner = () => {
                           </div>
                           <div className="banner-right-wrapper">
                             <div className="banner-right-img">
-                              {blackFriday ? (
-                                <img
-                                  src="/assets/img/home1/banner-right-tag.png"
-                                  alt=""
-                                  className="discount-tag"
-                                />
-                              ) : (
-                                <></>
-                              )}
                               <img
                                 src={banner_img}
                                 alt=""

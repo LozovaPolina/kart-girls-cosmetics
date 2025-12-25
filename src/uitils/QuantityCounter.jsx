@@ -1,9 +1,30 @@
 import React from "react";
-import useQuantityCounter from "../hooks/useQuantityCounter";
 
-function QuantityCounter() {
-  const { quantity, increment, decrement, handleInputChange } =
-    useQuantityCounter(1);
+import { useState } from "react";
+
+const QuantityCounter = ({ initialQuantity = 1, onQuantityChange }) => {
+  const [quantity, setQuantity] = useState(initialQuantity);
+
+  const increment = () => {
+    const newQuantity = quantity + 1;
+    setQuantity(newQuantity);
+    onQuantityChange?.(newQuantity);
+  };
+
+  const decrement = () => {
+    if (quantity > 1) {
+      const newQuantity = quantity - 1;
+      setQuantity(newQuantity);
+      onQuantityChange?.(newQuantity);
+    }
+  };
+
+  const handleInputChange = (e) => {
+    const value = parseInt(e.target.value) || 1;
+    const newQuantity = Math.max(1, value);
+    setQuantity(newQuantity);
+    onQuantityChange?.(newQuantity);
+  };
 
   return (
     <div className="quantity-counter">
@@ -30,6 +51,6 @@ function QuantityCounter() {
       </div>
     </div>
   );
-}
+};
 
 export default QuantityCounter;

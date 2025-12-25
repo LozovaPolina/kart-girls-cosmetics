@@ -1,43 +1,77 @@
+"use client";
+
+import { useState, useRef, useEffect } from "react";
+import { useRouter } from "next/navigation";
 import Link from "next/link";
-import React, { useState, useEffect, useRef } from "react";
 
 const Cart = () => {
   const [showCart, setShowCart] = useState(false);
-  const cartButtonRef = useRef(null);
+  const [isHoveringCart, setIsHoveringCart] = useState(false);
+  const [isHoveringMenu, setIsHoveringMenu] = useState(false);
+  const timeoutRef = useRef(null);
   const cartMenuRef = useRef(null);
+  const router = useRouter();
 
-  // Handle cart button click
-  const handleCartButtonClick = () => {
-    setShowCart(!showCart);
-  };
-
-  // Close the cart when a click occurs outside of the cart area
-  const handleOutsideClick = (event) => {
-    if (
-      cartMenuRef.current &&
-      !cartMenuRef.current.contains(event.target) &&
-      cartButtonRef.current !== event.target
-    ) {
+  const handleCartClick = () => {
+    if (showCart) {
+      router.push("/shop/cart");
       setShowCart(false);
     }
   };
 
+  const handleCartMouseEnter = () => {
+    setIsHoveringCart(true);
+    if (timeoutRef.current) {
+      clearTimeout(timeoutRef.current);
+    }
+    setShowCart(true);
+  };
+
+  const handleCartMouseLeave = () => {
+    setIsHoveringCart(false);
+    startCloseTimeout();
+  };
+
+  const handleMenuMouseEnter = () => {
+    setIsHoveringMenu(true);
+    if (timeoutRef.current) {
+      clearTimeout(timeoutRef.current);
+    }
+  };
+
+  const handleMenuMouseLeave = () => {
+    setIsHoveringMenu(false);
+    startCloseTimeout();
+  };
+
+  const startCloseTimeout = () => {
+    if (timeoutRef.current) {
+      clearTimeout(timeoutRef.current);
+    }
+
+    timeoutRef.current = setTimeout(() => {
+      if (!isHoveringCart) {
+        setShowCart(false);
+      }
+    }, 300);
+  };
+
   useEffect(() => {
-    // Add event listeners when the component mounts
-    document.addEventListener("click", handleOutsideClick);
-    // Clean up the event listeners when the component unmounts
     return () => {
-      document.removeEventListener("click", handleOutsideClick);
+      if (timeoutRef.current) {
+        clearTimeout(timeoutRef.current);
+      }
     };
   }, []);
 
   return (
-    <>
+    <div className="header-cart-wrapper">
       <button
-        ref={cartButtonRef.current}
-        onClick={handleCartButtonClick}
         type="button"
         className="modal-btn header-cart-btn"
+        onClick={handleCartClick}
+        onMouseEnter={handleCartMouseEnter}
+        onMouseLeave={handleCartMouseLeave}
       >
         <svg
           width={18}
@@ -50,9 +84,12 @@ const Cart = () => {
         </svg>
         <span>02</span>
       </button>
+
       <div
-        ref={cartMenuRef.current}
         className={`cart-menu ${showCart ? "active" : ""}`}
+        onMouseEnter={handleMenuMouseEnter}
+        onMouseLeave={handleMenuMouseLeave}
+        ref={cartMenuRef}
       >
         <div className="cart-body">
           <ul>
@@ -142,42 +179,25 @@ const Cart = () => {
             </li>
           </ul>
         </div>
+
         <div className="cart-footer">
-          <div className="pricing-area">
-            <ul>
-              <li>
-                <span>Sub Total</span>
-                <span>$468</span>
-              </li>
-              <li>
-                <span>Offer (20%)</span>
-                <span>$56</span>
-              </li>
-            </ul>
-            <ul className="total">
-              <li>
-                <span>Total</span>
-                <span>$425</span>
-              </li>
-            </ul>
-          </div>
-          <div className="footer-button">
-            <ul>
-              <li>
-                <Link legacyBehavior href="/shop">
-                  <a className="primary-btn1 hover-btn4">Continue Shopping</a>
-                </Link>
-              </li>
-              <li>
-                <Link legacyBehavior href="/checkout">
-                  <a className="primary-btn1 hover-btn3">Product Checkout</a>
-                </Link>
-              </li>
-            </ul>
-          </div>
+          <ul>
+            <li>
+              <Link href="/shop/cart">
+                <span className="primary-btn1 hover-btn3">Go to cart</span>
+              </Link>
+            </li>
+            <li>
+              <Link href="/shop/checkout">
+                <span className="primary-btn1 hover-btn3">
+                  Product Checkout
+                </span>
+              </Link>
+            </li>
+          </ul>
         </div>
       </div>
-    </>
+    </div>
   );
 };
 

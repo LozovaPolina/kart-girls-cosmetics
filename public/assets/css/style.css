@@ -460,7 +460,11 @@ p {
     margin-top: 40px;
   }
 }
-
+.checkout-title {
+  font-size: 24px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+}
 .primary-btn1 {
   padding: 12px 40px;
   background-color: var(--primary-color1);
@@ -1281,7 +1285,7 @@ header .nav-right .dropdown .modal-btn span {
   letter-spacing: 0.03em;
   text-transform: capitalize;
   color: #ffffff;
-  background-color: var(--primary-color1);
+  background-color: #96b87d;
   width: 15px;
   height: 15px;
   border-radius: 50%;
@@ -3870,7 +3874,7 @@ header.style-2 .nav-right::after {
 }
 .choose-product-section .choose-product-card .choose-product-card-content {
   position: absolute;
-  top: 40px;
+  bottom: 40px;
   left: 30px;
 }
 .choose-product-section
@@ -3880,10 +3884,10 @@ header.style-2 .nav-right::after {
   font-family: var(--font-Jost);
   font-style: normal;
   font-weight: 700;
-  font-size: 55px;
+  font-size: 40px;
   line-height: 1;
   text-transform: uppercase;
-  color: var(--text-color);
+  color: var(--white-color);
   margin-bottom: 10px;
 }
 .choose-product-section
@@ -3891,7 +3895,8 @@ header.style-2 .nav-right::after {
   .choose-product-card-content
   .first-text.style-2 {
   color: var(--white-color);
-  margin-left: -65px;
+  bottom: 0;
+  top: 40;
 }
 @media (min-width: 992px) and (max-width: 1199px) {
   .choose-product-section
@@ -3938,8 +3943,8 @@ header.style-2 .nav-right::after {
 .choose-product-section
   .choose-product-card
   .choose-product-card-content.style-2 {
-  left: unset;
-  right: 30px;
+  bottom: 0;
+  top: 40;
 }
 @media (min-width: 1200px) and (max-width: 1399px) {
   .choose-product-section .choose-product-card .choose-product-card-content {
@@ -6356,7 +6361,7 @@ header.style-2 .nav-right::after {
   Say About section
 ........................*/
 .say-about-section {
-  background: #f1faff;
+  background: #d2deca;
   padding: 100px 0;
   overflow: hidden;
   position: relative;
@@ -6885,7 +6890,10 @@ header.style-2 .nav-right::after {
     url("../img/home1/newsletter-bg.png");
   -o-object-fit: cover;
   object-fit: cover;
+  background-size: cover;
+
   background-repeat: no-repeat;
+  background-position: center;
   padding: 110px 10px 110px 10px;
 }
 .newsletter-section .newsletter-banner .newsletter-content {
@@ -8069,7 +8077,10 @@ header.style-2 .nav-right::after {
 .add-cart-btn2.round {
   border-radius: 100px;
 }
-
+.coupon {
+  background: #fcf7ee;
+  padding-bottom: 20px;
+}
 .whistlist-section .whistlist-table .eg-table2 {
   width: 100%;
 }
@@ -9142,7 +9153,7 @@ header.style-2 .nav-right::after {
   transition: 0.5s;
 }
 .sidebar-area .shop-widget .shop-item li:hover::before {
-  background-color: var(--primary-color1);
+  background-color: #96b87d;
 }
 .sidebar-area .shop-widget .shop-item li.brand-list {
   display: flex;
@@ -12689,7 +12700,7 @@ header.style-2 .nav-right::after {
   }
 }
 .faq-section .faq-title h1 svg {
-  fill: #000;
+  fill: #96b87d;
   margin-left: 15px;
 }
 .faq-section .faq-title h1 span {
@@ -12714,7 +12725,7 @@ header.style-2 .nav-right::after {
   letter-spacing: 1.05px;
 }
 .faq-section .faq-item h3 svg {
-  fill: rgba(34, 34, 34, 0.2);
+  fill: #96b87d66;
 }
 @media (max-width: 576px) {
   .faq-section .faq-item h3 {
