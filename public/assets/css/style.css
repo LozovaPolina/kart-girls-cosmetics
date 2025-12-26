@@ -9110,7 +9110,7 @@ header.style-2 .nav-right::after {
   font-weight: 600;
   line-height: 1;
   letter-spacing: 0.4px;
-  border-bottom: 2px solid var(--primary-color1);
+  border-bottom: 2px solid #96b87d;
   display: inline-block;
   margin-bottom: 30px;
 }
@@ -15746,4 +15746,7 @@ Testimonial-Section Css
 }
 .uderlined-link:hover {
   color: var(--primary-color1);
+}
+.bg-beige {
+  background: #fcf7ee;
 }

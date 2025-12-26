@@ -1,7 +1,6 @@
 export const products = [
   {
     id: 1,
-    href: "/shop/product-default",
     title: "Poutsicle Hydrating Lip Stain",
     brand: "REVLON",
     price: 150,
@@ -18,7 +17,6 @@ export const products = [
   },
   {
     id: 2,
-    href: "/shop/product-default",
     title: "Hydrating Waves",
     brand: "Sea Breeze",
     price: "$150.00 - $200.00",
@@ -27,7 +25,6 @@ export const products = [
   },
   {
     id: 3,
-    href: "/shop/product-default",
     title: "Organic Jojoba Blend",
     brand: "Lash Luxe",
     price: 150,
@@ -37,7 +34,6 @@ export const products = [
   },
   {
     id: 6,
-    href: "/shop/product-default",
     title: "Organic Jojoba Blend",
     brand: "Lash Luxe",
     price: 150,
@@ -47,7 +43,6 @@ export const products = [
   },
   {
     id: 4,
-    href: "/shop/product-default",
     title: "Organic Jojoba Blend",
     brand: "Lash Luxe",
     price: 150,
@@ -57,7 +52,6 @@ export const products = [
   },
   {
     id: 5,
-    href: "/shop/product-default",
     title: "Organic Jojoba Blend",
     brand: "Lash Luxe",
     price: 150,

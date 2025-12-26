@@ -18,7 +18,7 @@ const BlogGridRightSidebarPage = () => {
                       image={e.grid_img}
                       date={e.date}
                       title={e.grid_title}
-                      href="/blog"
+                      href="/blog-details/1"
                       description={e.gird_driscription}
                     ></ArticleCard>
                   </div>

@@ -14,392 +14,300 @@ const Checkout = () => {
 
   return (
     <>
-      <div className="checkout-section pt-110 mb-110">
-        <div className="container">
-          <div className="row gy-5">
-            <div className="col-lg-7">
-              <div className="form-wrap mb-30">
-                <h4>Billing Details</h4>
-                <form>
-                  <div className="row">
-                    <div className="col-lg-6">
-                      <div className="form-inner">
-                        <label>First Name</label>
-                        <input type="text" name="fname" placeholder="Polina" />
-                      </div>
+      <div className="checkout-section  mb-110">
+        <div className="row gy-5 ">
+          <div className="col-12 pt-40 col-lg-6 bg-white d-flex justify-content-end">
+            <div style={{ maxWidth: "600px" }} className="content-wrap">
+              <h3 className="mb-30">Contact information</h3>
+              <form>
+                <div className="row mb-20">
+                  <h4>Your contacts</h4>
+                  <div className="col-lg-6">
+                    <div className="form-inner">
+                      <label>First Name</label>
+                      <input type="text" name="fname" placeholder="Polina" />
                     </div>
-                    <div className="col-lg-6">
-                      <div className="form-inner">
-                        <label>Last Name</label>
-                        <input type="text" name="fname" placeholder="Lozova" />
-                      </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="form-inner">
+                      <label>Last Name</label>
+                      <input type="text" name="fname" placeholder="Lozova" />
                     </div>
-                    <div className="col-lg-6">
-                      <div className="form-inner">
-                        <label>Email</label>
-                        <input
-                          type="text"
-                          name="fname"
-                          placeholder="exemple@emaill.com"
-                        />
-                      </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="form-inner">
+                      <label>Email</label>
+                      <input
+                        type="text"
+                        name="fname"
+                        placeholder="exemple@emaill.com"
+                      />
                     </div>
-                    <div className="col-lg-6">
-                      <div className="form-inner">
-                        <label>Phone Number*</label>
-                        <input
-                          type="text"
-                          name="fname"
-                          placeholder="+1 98 65 78 78"
-                        />
-                      </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="form-inner">
+                      <label>Phone Number*</label>
+                      <input
+                        type="text"
+                        name="fname"
+                        placeholder="+1 98 65 78 78"
+                      />
                     </div>
-                    <div className="faq-section mt-25 mb-35 ">
-                      <div className="faq-content">
-                        <div className="accordion">
-                          <AccordionItem
-                            index={1}
-                            title={"Company information (optional)"}
-                            accordionId={"accordion_form"}
-                            isOpen={activeIndex === 1}
-                            onToggle={handleToggle}
-                            contentClassName="px-0"
-                            titleClassName="checkout-title"
-                          >
-                            <div className="row">
-                              <div className="col-12">
-                                <div className="form-inner">
-                                  <label>Company Name (optional)</label>
-                                  <input
-                                    type="text"
-                                    name="fname"
-                                    placeholder="Beauty Expert Group"
-                                  />
-                                </div>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="form-inner">
-                                  <label>ID / VAT Number (optional)</label>
-                                  <input
-                                    type="text"
-                                    name="fname"
-                                    placeholder="House and street name"
-                                  />
-                                </div>
-                              </div>
-                              <div className="col-lg-6">
-                                <div className="form-inner">
-                                  <label>EORI Number (optional)</label>
-                                  <input
-                                    type="text"
-                                    name="fname"
-                                    placeholder="PL2118383472"
-                                  />
-                                </div>
+                  </div>
+                  <div className="faq-section mt-25 mb-35 ">
+                    <div className="faq-content">
+                      <div className="accordion">
+                        <AccordionItem
+                          index={1}
+                          title={"Company information (optional)"}
+                          accordionId={"accordion_form"}
+                          isOpen={activeIndex === 1}
+                          onToggle={handleToggle}
+                          contentClassName="px-0"
+                          titleClassName="checkout-title"
+                        >
+                          <div className="row">
+                            <div className="col-12">
+                              <div className="form-inner">
+                                <label>Company Name (optional)</label>
+                                <input
+                                  type="text"
+                                  name="fname"
+                                  placeholder="Beauty Expert Group"
+                                />
                               </div>
                             </div>
-                          </AccordionItem>
-                        </div>
-                      </div>
-                    </div>
-                    <h4>Delivery address</h4>
-                    <div className="col-12">
-                      <div className="form-inner">
-                        <label>Country / Region</label>
-                        <input
-                          type="text"
-                          name="fname"
-                          placeholder="Your country name"
-                        />
-                      </div>
-                    </div>
-                    <div className="col-lg-6">
-                      <div className="form-inner">
-                        <label>City</label>
-                        <input
-                          type="text"
-                          name="fname"
-                          placeholder="House and street name"
-                        />
-                      </div>
-                    </div>
-                    <div className="col-lg-6">
-                      <div className="form-inner">
-                        <label>Address</label>
-                        <input
-                          type="text"
-                          name="fname"
-                          placeholder="House and street name"
-                        />
-                      </div>
-                    </div>
-                    <div className="col-lg-6">
-                      <div className="form-inner">
-                        <label>House/Apartment Number*</label>
-                        <input type="text" name="fname" placeholder="15A" />
-                      </div>
-                    </div>
-                    <div className="col-lg-6">
-                      <div className="form-inner">
-                        <label>Postal Code*</label>
-                        <input type="text" name="fname" placeholder="30-123" />
-                      </div>
-                    </div>
-                    <div className="col-12">
-                      <div className="form-inner">
-                        <textarea
-                          name="message"
-                          placeholder="Order Notes (Optional)"
-                          rows={3}
-                          defaultValue={""}
-                        />
+                            <div className="col-lg-6">
+                              <div className="form-inner">
+                                <label>ID / VAT Number (optional)</label>
+                                <input
+                                  type="text"
+                                  name="fname"
+                                  placeholder="House and street name"
+                                />
+                              </div>
+                            </div>
+                            <div className="col-lg-6">
+                              <div className="form-inner">
+                                <label>EORI Number (optional)</label>
+                                <input
+                                  type="text"
+                                  name="fname"
+                                  placeholder="PL2118383472"
+                                />
+                              </div>
+                            </div>
+                          </div>
+                        </AccordionItem>
                       </div>
                     </div>
                   </div>
-                </form>
-              </div>
+                  <h4>Delivery address</h4>
+                  <div className="col-12">
+                    <div className="form-inner">
+                      <label>Country / Region</label>
+                      <input
+                        type="text"
+                        name="fname"
+                        placeholder="Your country name"
+                      />
+                    </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="form-inner">
+                      <label>City</label>
+                      <input
+                        type="text"
+                        name="fname"
+                        placeholder="House and street name"
+                      />
+                    </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="form-inner">
+                      <label>Address</label>
+                      <input
+                        type="text"
+                        name="fname"
+                        placeholder="House and street name"
+                      />
+                    </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="form-inner">
+                      <label>House/Apartment Number*</label>
+                      <input type="text" name="fname" placeholder="15A" />
+                    </div>
+                  </div>
+                  <div className="col-lg-6">
+                    <div className="form-inner">
+                      <label>Postal Code*</label>
+                      <input type="text" name="fname" placeholder="30-123" />
+                    </div>
+                  </div>
+                  <div className="col-12">
+                    <div className="form-inner">
+                      <textarea
+                        name="message"
+                        placeholder="Order Notes (Optional)"
+                        rows={3}
+                        defaultValue={""}
+                      />
+                    </div>
+                  </div>
+                </div>
+                <button type="submit" className="primary-btn1  hover-btn3">
+                  Product Checkout
+                </button>
+              </form>
             </div>
-            <div className="col-lg-5">
-              <div className="added-product-summary mb-30">
-                <h5>Order Summary</h5>
-                <ul className="added-products">
-                  <li className="single-product">
-                    <div className="product-area">
-                      <div className="product-img">
-                        <img
-                          src="/assets/img/inner-page/checkout-product-img1.png"
-                          alt=""
-                        />
-                      </div>
-                      <div className="product-info">
-                        <h5>
-                          <a href="#">Brand new Nail Polish</a>
-                        </h5>
-                        <div className="product-total">
-                          <QuantityCounter />
-                          <strong>
-                            {" "}
-                            <i className="bi bi-x-lg px-2" />
-                            <span className="product-price">$39.00</span>
-                          </strong>
+          </div>
+
+          <div className="col-12 pt-40 col-lg-6  bg-beige d-flex justify-content-start">
+            <div className="content-wrap">
+              <div className="order-summary-wrapper">
+                {" "}
+                <div
+                  style={{ maxWidth: "600px" }}
+                  className="added-product-summary mb-30"
+                >
+                  <h5>Order Summary</h5>
+                  <ul className="added-products ">
+                    <li className="single-product">
+                      <div className="product-area">
+                        <div className="product-img">
+                          <img
+                            src="/assets/img/inner-page/checkout-product-img1.png"
+                            alt=""
+                          />
+                        </div>
+                        <div className="product-info">
+                          <h5>
+                            <a href="#">Brand new Nail Polish</a>
+                          </h5>
+                          {/* <div className="product-total">
+                            <QuantityCounter />
+                            <strong>
+                              {" "}
+                              <i className="bi bi-x-lg px-2" />
+                              <span className="product-price">$39.00</span>
+                            </strong>
+                          </div> */}
                         </div>
                       </div>
-                    </div>
-                    <div className="delete-btn">
-                      <i className="bx bx-x" />
-                    </div>
-                  </li>
-                  <li className="single-product">
-                    <div className="product-area">
-                      <div className="product-img">
-                        <img
-                          src="/assets/img/inner-page/checkout-product-img2.png"
-                          alt=""
-                        />
+                      <div className="">
+                        <span className="product-price">$39.00</span>
                       </div>
-                      <div className="product-info">
-                        <h5>
-                          <a href="#">Brand new Face Product</a>
-                        </h5>
-                        <div className="product-total">
-                          <QuantityCounter />
-                          <strong>
-                            {" "}
-                            <i className="bi bi-x-lg px-2" />
-                            <span className="product-price">$60.00</span>
-                          </strong>
+                    </li>
+                    <li className="single-product">
+                      <div className="product-area">
+                        <div className="product-img">
+                          <img
+                            src="/assets/img/inner-page/checkout-product-img1.png"
+                            alt=""
+                          />
+                        </div>
+                        <div className="product-info">
+                          <h5>
+                            <a href="#">Brand new Nail Polish</a>
+                          </h5>
+                          {/* <div className="product-total">
+                            <QuantityCounter />
+                            <strong>
+                              {" "}
+                              <i className="bi bi-x-lg px-2" />
+                              <span className="product-price">$39.00</span>
+                            </strong>
+                          </div> */}
                         </div>
                       </div>
-                    </div>
-                    <div className="delete-btn">
-                      <i className="bx bx-x" />
-                    </div>
-                  </li>
-                  <li className="single-product">
-                    <div className="product-area">
-                      <div className="product-img">
-                        <img
-                          src="/assets/img/inner-page/checkout-product-img3.png"
-                          alt=""
-                        />
+                      <div className="">
+                        <span className="product-price">$39.00</span>
                       </div>
-                      <div className="product-info">
-                        <h5>
-                          <a href="#">Brand new Shampoo</a>
-                        </h5>
-                        <div className="product-total">
-                          <QuantityCounter />
-                          <strong>
-                            {" "}
-                            <i className="bi bi-x-lg px-2" />
-                            <span className="product-price">$40.00</span>
-                          </strong>
+                    </li>
+                    <li className="single-product">
+                      <div className="product-area">
+                        <div className="product-img">
+                          <img
+                            src="/assets/img/inner-page/checkout-product-img1.png"
+                            alt=""
+                          />
+                        </div>
+                        <div className="product-info">
+                          <h5>
+                            <a href="#">Brand new Nail Polish</a>
+                          </h5>
+                          {/* <div className="product-total">
+                            <QuantityCounter />
+                            <strong>
+                              {" "}
+                              <i className="bi bi-x-lg px-2" />
+                              <span className="product-price">$39.00</span>
+                            </strong>
+                          </div> */}
                         </div>
                       </div>
-                    </div>
-                    <div className="delete-btn">
-                      <i className="bx bx-x" />
-                    </div>
-                  </li>
-                </ul>
-              </div>
-              <div className="cost-summary mb-30">
-                <table className="table cost-summary-table">
-                  <thead>
-                    <tr>
-                      <th>Subtotal</th>
-                      <th>$128.70</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td className="tax">Tax</td>
-                      <td>$5</td>
-                    </tr>
-                    <tr>
-                      <td>Total ( tax excl.)</td>
-                      <td>$15</td>
-                    </tr>
-                    <tr>
-                      <td>Total ( tax incl.)</td>
-                      <td>$15</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-              <div className="cost-summary total-cost mb-30">
-                <table className="table cost-summary-table total-cost">
-                  <thead>
-                    <tr>
-                      <th>Total</th>
-                      <th>$162.70</th>
-                    </tr>
-                  </thead>
-                </table>
-              </div>
-              <form className="payment-form">
-                <div className="payment-methods mb-30">
-                  <ul className="payment-list">
-                    <li className="check-payment">
-                      <div className="form-check payment-check">
-                        <h6>Check payments</h6>
-                        <p className="para">
-                          Please send a check to Store Name, Store Street, Store
-                          State / Country, Store Postcode.
-                        </p>
+                      <div className="">
+                        <span className="product-price">$39.00</span>
                       </div>
-                      <div className="checked"></div>
-                    </li>
-                    <li className="cash-delivary">
-                      <div className="form-check payment-check">
-                        <h6>Cash on delivery</h6>
-                        <p className="para">Pay with cash upon delivery.</p>
-                      </div>
-                      <div className="checked"></div>
-                    </li>
-                    <li className="paypal">
-                      <div className="form-check payment-check paypal">
-                        <h6>Paypal</h6>
-                        <img src="/assets/img/inner-page/payment.png" alt="" />
-                        <a href="#" className="about-paypal">
-                          What is PayPal?
-                        </a>
-                      </div>
-                      <div className="checked"></div>
-                    </li>
-                    <li className="stripe">
-                      <h6>Card</h6>
-                      <div className="checked"></div>
                     </li>
                   </ul>
-                  <div
-                    className="choose-payment-method pt-25 pb-25"
-                    id="strip-payment"
-                    style={{ display: "none" }}
-                  >
-                    <h5>Select Your Payment Method</h5>
-                    <div className="row gy-4 g-4">
-                      <div className="col-md-12">
-                        <div className="input-area">
-                          <label>Card Number</label>
-                          <div className="input-field">
-                            <input
-                              type="text"
-                              placeholder="1234 1234 1234 1234"
-                            />
-                            <img
-                              src="/assets/img/inner-page/payment.png"
-                              alt=""
-                            />
-                          </div>
-                        </div>
-                      </div>
-                      <div className="col-xl-7">
-                        <div className="input-area">
-                          <label>Expiration Date</label>
-                          <div className="row gy-4">
-                            <div className="col-sm-6">
-                              <SelectComponent
-                                options={[
-                                  "January",
-                                  "February",
-                                  "March",
-                                  "April",
-                                  "May",
-                                  "June",
-                                  "July",
-                                  "August",
-                                  "September",
-                                  "October",
-                                  "November",
-                                  "December",
-                                ]}
-                                placeholder="Month"
-                              />
-                            </div>
-                            <div className="col-sm-6">
-                              <SelectComponent
-                                options={[
-                                  "01",
-                                  "02",
-                                  "03",
-                                  "04",
-                                  "05",
-                                  "06",
-                                  "07",
-                                ]}
-                                placeholder="Day"
-                              />
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div className="col-xl-5">
-                        <div className="input-area">
-                          <label>CVC</label>
-                          <input type="text" placeholder={123} />
-                        </div>
+                </div>
+                <div
+                  style={{ maxWidth: "600px" }}
+                  className="coupon whistlist-section"
+                >
+                  {" "}
+                  <div className="container">
+                    <div className="row g-4">
+                      <div className="col-lg-12">
+                        <table className="cart-table">
+                          <thead>
+                            <tr>
+                              <th>Cart Totals</th>
+                              <th />
+                              <th>$128.70</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Shipping</td>
+                              <td>
+                                <ul className="cost-list text-start">
+                                  <li>Shipping Fee</li>
+                                  <li>Total ( tax excl.)</li>
+                                  <li>Total ( tax incl.)</li>
+                                  <li>Taxes</li>
+                                  <li>
+                                    Shipping Enter your address to view shipping
+                                    options. <br />{" "}
+                                    <a href="#">Calculate shipping</a>
+                                  </li>
+                                </ul>
+                              </td>
+                              <td>
+                                <ul className="single-cost text-center">
+                                  <li>Fee</li>
+                                  <li>$15</li>
+                                  <li />
+                                  <li>$15</li>
+                                  <li>$15</li>
+                                  <li>$5</li>
+                                </ul>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>Subtotal</td>
+                              <td />
+                              <td>$162.70</td>
+                            </tr>
+                          </tbody>
+                        </table>
                       </div>
                     </div>
                   </div>
-                  <div className="payment-form-bottom d-flex align-items-start">
-                    <input
-                      type="checkbox"
-                      className="custom-check-box"
-                      id="terms"
-                    />
-                    <label htmlFor="terms">
-                      I have read and agree to the website{" "}
-                      <a href="#">Terms and conditions</a>
-                    </label>
-                  </div>
                 </div>
-                <div className="place-order-btn">
-                  <button type="submit" className="primary-btn1 hover-btn3">
-                    Place Order
-                  </button>
-                </div>
-              </form>
+              </div>
             </div>
           </div>
         </div>

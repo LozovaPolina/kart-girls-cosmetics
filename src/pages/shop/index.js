@@ -297,6 +297,7 @@ const ShopPage = () => {
             <div className="row gy-4 mb-80 ">
               {products.map((p) => (
                 <ProductCard
+                  href={`/shop/product/${p.id}`}
                   key={p.id}
                   {...p}
                   colClass={`col${

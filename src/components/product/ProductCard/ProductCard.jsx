@@ -9,7 +9,7 @@ import ProductModal from "../ProductModal/ProductModal";
 import { useEffect, useState } from "react";
 
 export default function ProductCard({
-  href,
+  href = "/shop/product/1",
   title,
   brand,
   price,
